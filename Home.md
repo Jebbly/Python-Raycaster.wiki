@@ -3,6 +3,6 @@
 ## Navigation:
 - Dependencies
 - Raycasting Process
-- Texturing Process
 - Floorcasting Process
+- Texturing Process
 - Additional Resources
